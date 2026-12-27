@@ -1,6 +1,3 @@
 # À compléter avant le premier commit.
 INTERNAL_NOTE.txt
-*.zip
-.ipynb_checkpoints/
-Thumbs.db
-noms.txt
+
