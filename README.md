@@ -1,4 +1,5 @@
 # ASTER, CASE 3 : expertise indépendante d'images du CCR
+Tous les résultats se trouvent dans le dossier [results](results/).
 
 ## 1. Objectif et contributions
 section1 Deux laboratoires, Northbridge et Westhaven, ont analysé les mêmes images
@@ -14,6 +15,7 @@ quelles affirmations de chaque laboratoire sont soutenues par les données.
 | D | Rédaction du README ; fusion de la branche dans main |
 
 ## 2. Méthodes et preuves
+
 Logiciel : Fiji (ImageJ 2.18.0 / 1.54p). Toutes les images sont analysées en entier.
 
 ### IHC (EpCAM)
@@ -66,6 +68,7 @@ Le seuil de 80 a été préféré au seuil de 40, car ce dernier fusionnait des 
 ![Avant, cellules mortes](results/VIAB_BEFORE_dead.png)
 ![Après, cellules vivantes](results/VIAB_AFTER_live.png)
 ![Après, cellules mortes](results/VIAB_AFTER_dead.png)
+
 
 ## 3. Évaluation FAIR, qualité des données et nettoyage
 ### Nettoyage de measurements_raw.csv
