@@ -1,5 +1,6 @@
 # ASTER, CASE 3 : expertise indépendante d'images du CCR
 Tous les résultats se trouvent dans le dossier [results](results/).
+Le notebook [analysis_starter.ipynb](analysis_starter.ipynb) contient le code et les sorties, dont les graphiques, également enregistrés dans [results/figures](results/figures/).
 
 ## 1. Objectif et contributions
 section1 Deux laboratoires, Northbridge et Westhaven, ont analysé les mêmes images
